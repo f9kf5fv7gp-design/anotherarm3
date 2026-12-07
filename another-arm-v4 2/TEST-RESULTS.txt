@@ -1,0 +1,17 @@
+test_auth_and_logout (test_server.Integration.test_auth_and_logout) ... ok
+test_compass_each_step (test_server.Integration.test_compass_each_step) ... ok
+test_cross_origin_and_public_assets (test_server.Integration.test_cross_origin_and_public_assets) ... ok
+test_immediate_report_aggregates (test_server.Integration.test_immediate_report_aggregates) ... ok
+test_imported_pilot_and_local_aggregation (test_server.Integration.test_imported_pilot_and_local_aggregation) ... ok
+test_petition_and_restart (test_server.Integration.test_petition_and_restart) ... ok
+test_report_tracking_stats_and_deletion (test_server.Integration.test_report_tracking_stats_and_deletion) ... ok
+test_all_routes_guarded (test_gate.GateChecks.test_all_routes_guarded) ... ok
+test_features (test_v4.V4Checks.test_features) ... ok
+test_v4_routes (test_v4.V4Checks.test_v4_routes) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 7.918s
+
+OK
+Phone controller simulation passed: auto mode switching, four grouped tabs, action links, zoom, directory search.
+24 public/admin route markup checks passed.

@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: another-arm-staging
+    runtime: python
+    plan: starter
+    buildCommand: python -m py_compile server.py pilot.py v4.py
+    startCommand: python server.py
+    healthCheckPath: /api/health
+    disk:
+      name: arm-test-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: ARM_CLOUD
+        value: "1"
+      - key: ARM_BIND
+        value: "0.0.0.0"
+      - key: HTTPS
+        value: "1"
+      - key: DB_PATH
+        value: /var/data/arm.sqlite3
+      - key: ADMIN_PASSWORD
+        sync: false
+      - key: STAGING_PASSWORD
+        sync: false
