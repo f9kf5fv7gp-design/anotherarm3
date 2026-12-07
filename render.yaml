@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: another-arm-staging
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python server.py
+    healthCheckPath: /api/health
+    envVars:
+      - key: ARM_CLOUD
+        value: "1"
+      - key: ARM_BIND
+        value: "0.0.0.0"
+      - key: HTTPS
+        value: "1"
+      - key: DATABASE_URL
+        sync: false
+      - key: ADMIN_PASSWORD
+        sync: false
+      - key: STAGING_PASSWORD
+        sync: false
